@@ -1,7 +1,7 @@
 ## 传送入口
 
 > [!IMPORTANT]
-> **主传送目标**：👉 [**F-Jayson / android-course-labs（全部实验入口）**](https://github.com/F-Jayson/android-course-labs)
+> **期中NotePad**：👉 [**F-Jayson / NotePad**](https://github.com/F-Jayson/NotePad)
 
 <div align="center">
   <a href="https://github.com/F-Jayson/android-course-labs">
